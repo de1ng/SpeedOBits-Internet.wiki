@@ -1,1 +1,3 @@
-Welcome to the SpeedOBits-Internet wiki!
+Welcome to the SpeedOBits-Internet New Hire Training wiki!
+
+
